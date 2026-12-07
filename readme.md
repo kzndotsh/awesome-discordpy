@@ -86,13 +86,13 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 - [python-discord/snekbox](https://github.com/python-discord/snekbox) - NSJail sandbox for evaluating untrusted Python, used by Python Discord. <span title="Last activity 2026-11">⚡</span>
 - [scarletcafe/jishaku](https://github.com/scarletcafe/jishaku) - REPL, extension reload, and debug cog for running bots. <span title="Last activity 2026-11">⚡</span>
-- [CraftSpider/dpytest](https://github.com/CraftSpider/dpytest) - Fake Discord backend for writing bot tests. <span title="Last activity 2026-06">⚡</span>
+- [CraftSpider/dpytest](https://github.com/CraftSpider/dpytest) - Fake Discord backend for writing bot tests. <span title="Last activity 2026-06">🕰️</span>
 
 ### UI
 
+- [HollowTheSilver/CascadeUI](https://github.com/HollowTheSilver/CascadeUI) - Redux-style centralized state, persistence, and Components V2 patterns. <span title="Last activity 2026-12">⚡</span>
 - [thegamecracks/discord-ext-pager](https://github.com/thegamecracks/discord-ext-pager) - Paginator with an API close to discord-ext-menus. <span title="Last activity 2026-10">⚡</span>
 - [keizaiya/discord-ext-flow](https://github.com/keizaiya/discord-ext-flow) - State-machine control flow on top of `discord.ui`. <span title="Last activity 2026-10">⚡</span>
-- [HollowTheSilver/CascadeUI](https://github.com/HollowTheSilver/CascadeUI) - Redux-style centralized state, persistence, and Components V2 patterns. <span title="Last activity 2026-10">⚡</span>
 - [Defxult/reactionmenu](https://github.com/Defxult/reactionmenu) - Paginator with buttons, reactions, and select-based categories. <span title="Last activity 2026-05">🕰️</span>
 - [Soheab/discord-py-paginators](https://github.com/Soheab/discord-py-paginators) - Button and other paginator types with published docs. <span title="Last activity 2025-10">🕰️</span>
 - [Soheab/cv2examples](https://github.com/Soheab/cv2examples) - Screenshots and sample layouts for Components V2. <span title="Last activity 2025-07">🕰️</span>
@@ -107,7 +107,7 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 ### Inter-Process Communication
 
-- [No767/discord-ext-ipcx](https://github.com/No767/discord-ext-ipcx) - Maintained IPC extension for splitting the bot across processes. <span title="Last activity 2026-11">⚡</span>
+- [No767/discord-ext-ipcx](https://github.com/No767/discord-ext-ipcx) - Maintained IPC extension for splitting the bot across processes. <span title="Last activity 2026-12">⚡</span>
 
 ### Voice receive
 
@@ -120,20 +120,20 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 ### Lavalink
 
-- [PyLav/PyLav](https://github.com/PyLav/PyLav) - Lavalink wrapper aimed at bots including Red-DiscordBot. <span title="Last activity 2026-11">⚡</span>
-- [ooliver1/mafic](https://github.com/ooliver1/mafic) - Typed Lavalink client that also supports nextcord, disnake, and Pycord. <span title="Last activity 2026-11">⚡</span>
-- [sonolink/sonolink](https://github.com/sonolink/sonolink) - Typed Lavalink v4 client built on msgspec; also supports Pycord and disnake. <span title="Last activity 2026-11">⚡</span>
-- [devoxin/Lavalink.py](https://github.com/devoxin/Lavalink.py) - Lavalink client with multi-node load balancing, filters, and custom sources. <span title="Last activity 2026-11">⚡</span>
+- [PyLav/PyLav](https://github.com/PyLav/PyLav) - Lavalink wrapper aimed at bots including Red-DiscordBot. <span title="Last activity 2026-12">⚡</span>
+- [ooliver1/mafic](https://github.com/ooliver1/mafic) - Typed Lavalink client that also supports nextcord, disnake, and Pycord. <span title="Last activity 2026-12">⚡</span>
+- [sonolink/sonolink](https://github.com/sonolink/sonolink) - Typed Lavalink v4 client built on msgspec; also supports Pycord and disnake. <span title="Last activity 2026-12">⚡</span>
+- [devoxin/Lavalink.py](https://github.com/devoxin/Lavalink.py) - Lavalink client with multi-node load balancing, filters, and custom sources. <span title="Last activity 2026-12">⚡</span>
+- [Cog-Creators/Red-Lavalink](https://github.com/Cog-Creators/Red-Lavalink) - Lavalink client used by Red-DiscordBot, usable in any bot. <span title="Last activity 2026-12">⚡</span>
 - [ParrotXray/lava-lyra](https://github.com/ParrotXray/lava-lyra) - Lavalink v4 and Nodelink v3 client that also supports Pycord. <span title="Last activity 2026-11">⚡</span>
 - [cloudwithax/pomice](https://github.com/cloudwithax/pomice) - Lavalink client with Spotify and Apple Music querying. <span title="Last activity 2026-10">⚡</span>
 - [PythonistaGuild/Wavelink](https://github.com/PythonistaGuild/Wavelink) - Async Lavalink v4 client. <span title="Last activity 2026-07">⚡</span>
 - [HazemMeqdad/lavaplay.py](https://github.com/HazemMeqdad/lavaplay.py) - Lavalink v4 node manager that works with any async Discord wrapper. <span title="Last activity 2026-05">🕰️</span>
-- [Cog-Creators/Red-Lavalink](https://github.com/Cog-Creators/Red-Lavalink) - Lavalink client used by Red-DiscordBot, usable in any bot. <span title="Last activity 2026-03">🕰️</span>
 
 ### Authentication
 
 - [Soheab/oauthcord.py](https://github.com/Soheab/oauthcord.py) - Async OAuth2 client with typed REST models; not a bot framework. <span title="Last activity 2026-11">⚡</span>
-- [Rapptz/open-collective-discord-auth](https://github.com/Rapptz/open-collective-discord-auth) - Linked-role auth server for Open Collective membership. <span title="Last activity 2026-06">⚡</span>
+- [Rapptz/open-collective-discord-auth](https://github.com/Rapptz/open-collective-discord-auth) - Linked-role auth server for Open Collective membership. <span title="Last activity 2026-06">🕰️</span>
 - [treeben77/discord-oauth2.py](https://github.com/treeben77/discord-oauth2.py) - OAuth2 and Linked Roles REST wrapper. <span title="Last activity 2026-01">🕰️</span>
 
 ### Metrics, Monitoring, and Logging
@@ -152,24 +152,24 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 ### Templates
 
-- [PaulMarisOUMary/Discord-Bot](https://github.com/PaulMarisOUMary/Discord-Bot) - 2.x starter with hybrid commands, Docker, logging, and a database. <span title="Last activity 2026-11">⚡</span>
+- [PaulMarisOUMary/Discord-Bot](https://github.com/PaulMarisOUMary/Discord-Bot) - 2.x starter with hybrid commands, Docker, logging, and a database. <span title="Last activity 2026-12">⚡</span>
 - [kkrypt0nn/Python-Discord-Bot-Template](https://github.com/kkrypt0nn/Python-Discord-Bot-Template) - Starter project for a personalized bot. <span title="Last activity 2026-11">⚡</span>
 
 ## Example Bots
 
 ### Reference implementations
 
-- [avizum/alpine](https://github.com/avizum/alpine) - Public source for a general-purpose bot; author recommends the hosted instance. <span title="Last activity 2026-11">⚡</span>
-- [AbstractUmbra/Mipha](https://github.com/AbstractUmbra/Mipha) - Umbra's personal bot, forked from RoboDanny and kept on latest library releases. <span title="Last activity 2026-11">⚡</span>
+- [avizum/alpine](https://github.com/avizum/alpine) - Public source for a general-purpose bot; author recommends the hosted instance. <span title="Last activity 2026-12">⚡</span>
+- [AbstractUmbra/Mipha](https://github.com/AbstractUmbra/Mipha) - Umbra's personal bot, forked from RoboDanny and kept on latest library releases. <span title="Last activity 2026-12">⚡</span>
 - [AlexFlipnote/discord_bot.py](https://github.com/AlexFlipnote/discord_bot.py) - Minimal starter bot. <span title="Last activity 2026-10">⚡</span>
 - [Kile/Killua](https://github.com/Kile/Killua) - Games, moderation, and todo lists, plus extra algorithm notes in-tree. <span title="Last activity 2026-08">⚡</span>
-- [Rapptz/RoboDanny](https://github.com/Rapptz/RoboDanny) - Rapptz's production bot; commonly used as a reference implementation. <span title="Last activity 2026-06">⚡</span>
+- [Rapptz/RoboDanny](https://github.com/Rapptz/RoboDanny) - Rapptz's production bot; commonly used as a reference implementation. <span title="Last activity 2026-06">🕰️</span>
 - [onerandomusername/monty-python](https://github.com/onerandomusername/monty-python) - Helper bot for Python project development. <span title="Last activity 2026-02">🕰️</span>
 
 ### Community and moderation
 
-- [python-discord/bot](https://github.com/python-discord/bot) - Moderation, utils, and community tools for Python Discord. <span title="Last activity 2026-11">⚡</span>
-- [Tortoise-Community/tortoise-bot](https://github.com/Tortoise-Community/tortoise-bot) - Community bot for the Tortoise Discord. <span title="Last activity 2026-11">⚡</span>
+- [python-discord/bot](https://github.com/python-discord/bot) - Moderation, utils, and community tools for Python Discord. <span title="Last activity 2026-12">⚡</span>
+- [Tortoise-Community/tortoise-bot](https://github.com/Tortoise-Community/tortoise-bot) - Community bot for the Tortoise Discord. <span title="Last activity 2026-12">⚡</span>
 - [modmail-dev/Modmail](https://github.com/modmail-dev/Modmail) - Shared staff inbox, similar to Reddit Modmail. <span title="Last activity 2026-11">⚡</span>
 - [python-discord/sir-robin](https://github.com/python-discord/sir-robin) - Event-management bot for Python Discord. <span title="Last activity 2026-11">⚡</span>
 - [python-discord/sir-lancebot](https://github.com/python-discord/sir-lancebot) - On-ramp bot for new open-source contributors at Python Discord. <span title="Last activity 2026-09">⚡</span>
@@ -179,29 +179,29 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 ### Frameworks
 
-- [Cog-Creators/Red-DiscordBot](https://github.com/Cog-Creators/Red-DiscordBot) - Self-hosted modular bot with a large cog ecosystem. <span title="Last activity 2026-11">⚡</span>
+- [Cog-Creators/Red-DiscordBot](https://github.com/Cog-Creators/Red-DiscordBot) - Self-hosted modular bot with a large cog ecosystem. <span title="Last activity 2026-12">⚡</span>
 
 ### Music and games
 
-- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - User-installable bot for Genshin Impact, Honkai: Star Rail, and other Hoyoverse games. <span title="Last activity 2026-11">⚡</span>
+- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - User-installable bot for Genshin Impact, Honkai: Star Rail, and other Hoyoverse games. <span title="Last activity 2026-12">⚡</span>
+- [ChocoMeow/Vocard](https://github.com/ChocoMeow/Vocard) - Music bot for YouTube, SoundCloud, Spotify, and Twitch. <span title="Last activity 2026-12">⚡</span>
 - [Ballsdex-Team/BallsDex-DiscordBot](https://github.com/Ballsdex-Team/BallsDex-DiscordBot) - Collect and trade countryballs. <span title="Last activity 2026-11">⚡</span>
-- [ChocoMeow/Vocard](https://github.com/ChocoMeow/Vocard) - Music bot for YouTube, SoundCloud, Spotify, and Twitch. <span title="Last activity 2026-11">⚡</span>
 - [poketwo/poketwo](https://github.com/poketwo/poketwo) - Pokémon catching and collecting, in the Pokécord style. <span title="Last activity 2025-02">🕰️</span>
 
 ### Specialized
 
-- [statch/gitbot](https://github.com/statch/gitbot) - GitHub notifications and developer tools. <span title="Last activity 2026-11">⚡</span>
+- [statch/gitbot](https://github.com/statch/gitbot) - GitHub notifications and developer tools. <span title="Last activity 2026-12">⚡</span>
+- [jakobdylanc/llmcord](https://github.com/jakobdylanc/llmcord) - LLM frontend for OpenAI-compatible APIs. <span title="Last activity 2026-12">⚡</span>
 - [Hunter87ff/Spruce](https://github.com/Hunter87ff/Spruce) - Tournament and server management. <span title="Last activity 2026-11">⚡</span>
 - [Yuuzi261/Tweetcord](https://github.com/Yuuzi261/Tweetcord) - Posts new tweets from followed X/Twitter accounts to chosen channels. <span title="Last activity 2026-11">⚡</span>
 - [mikeywhiston/ERM](https://github.com/mikeywhiston/ERM) - Staff tools aimed at Roblox communities. <span title="Last activity 2026-09">⚡</span>
-- [jakobdylanc/llmcord](https://github.com/jakobdylanc/llmcord) - LLM frontend for OpenAI-compatible APIs. <span title="Last activity 2026-08">⚡</span>
 - [cheran-senthil/TLE](https://github.com/cheran-senthil/TLE) - Competitive programming helper for Codeforces and similar sites. <span title="Last activity 2026-03">🕰️</span>
 
 ### Multipurpose
 
-- [Axobot-org/Axobot](https://github.com/Axobot-org/Axobot) - Multilingual general-purpose bot with moderation, XP, and Minecraft lookups. <span title="Last activity 2026-11">⚡</span>
-- [DTS-11/PizzaHat](https://github.com/DTS-11/PizzaHat) - General-purpose bot with a public website and AGPL source. <span title="Last activity 2026-11">⚡</span>
-- [joinemm/miso-bot](https://github.com/joinemm/miso-bot) - General-purpose bot with Last.fm and K-pop commands. <span title="Last activity 2026-11">⚡</span>
+- [Axobot-org/Axobot](https://github.com/Axobot-org/Axobot) - Multilingual general-purpose bot with moderation, XP, and Minecraft lookups. <span title="Last activity 2026-12">⚡</span>
+- [DTS-11/PizzaHat](https://github.com/DTS-11/PizzaHat) - General-purpose bot with a public website and AGPL source. <span title="Last activity 2026-12">⚡</span>
+- [joinemm/miso-bot](https://github.com/joinemm/miso-bot) - General-purpose bot with Last.fm and K-pop commands. <span title="Last activity 2026-12">⚡</span>
 - [Iapetus-11/Villager-Bot](https://github.com/Iapetus-11/Villager-Bot) - Minecraft-themed bot with server status checks, pixel art, and an economy game; sharded across clusters. <span title="Last activity 2026-10">⚡</span>
 - [wasi-master/wm_bot](https://github.com/wasi-master/wm_bot) - General-purpose bot with a large command set. <span title="Last activity 2026-07">⚡</span>
 - [Nirlep5252/EpicBot](https://github.com/Nirlep5252/EpicBot) - General-purpose bot with a large public command set. <span title="Last activity 2025-07">🕰️</span>
@@ -290,7 +290,7 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 - [Intent Calculator](https://ziad87.net/intents/) - Build a gateway intents bitfield for Identify.
 - [Embed Visualizer](https://leovoel.github.io/embed-visualizer/) - Live embed designer with generated library snippets.
 - [scarletcafe/discord.py-docker](https://github.com/scarletcafe/discord.py-docker) - Source for the `gorialis/discord.py` Docker images with the library preinstalled. <span title="Last activity 2026-04">🕰️</span>
-- [Soheab/discord.py-tags](https://github.com/Soheab/discord.py-tags) - Overflow copies of long tags from the official library Discord. <span title="Last activity 2024-12">🕰️</span>
+- [Soheab/discord.py-tags](https://github.com/Soheab/discord.py-tags) - Overflow copies of long tags from the official library Discord. <span title="Last activity 2024-12">💤</span>
 - [Soheab/dpy-badhosts](https://github.com/Soheab/dpy-badhosts) - Hosts the community generally warns against using for bots. <span title="Last activity 2024-11">💤</span>
 - [Soheab/dpy-missing-features](https://github.com/Soheab/dpy-missing-features) - Discord API features the library does not yet expose. <span title="Last activity 2024-08">💤</span>
 - [Rapptz/asqlite](https://github.com/Rapptz/asqlite) - Async wrapper around sqlite3. <span title="Last activity 2024-07">💤</span>
@@ -300,13 +300,13 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 disnake, nextcord, Novus, pycord, and discord.py-message-components are discord.py forks. hikari, hata, interactions.py, and discord.http are independent wrappers, not drop-in replacements for discord.py.
 
-- [disnake](https://github.com/DisnakeDev/disnake) - Async Discord API wrapper, forked from discord.py. <span title="Last activity 2026-11">⚡</span>
-- [pycord](https://github.com/Pycord-Development/pycord) - Maintained fork of discord.py. <span title="Last activity 2026-11">⚡</span>
-- [hikari](https://github.com/hikari-py/hikari) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-11">⚡</span>
+- [disnake](https://github.com/DisnakeDev/disnake) - Async Discord API wrapper, forked from discord.py. <span title="Last activity 2026-12">⚡</span>
+- [pycord](https://github.com/Pycord-Development/pycord) - Maintained fork of discord.py. <span title="Last activity 2026-12">⚡</span>
+- [hikari](https://github.com/hikari-py/hikari) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
+- [interactions.py](https://github.com/interactions-py/interactions.py) - Independent bot framework, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
+- [hata](https://github.com/HuyaneMatsu/hata) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
 - [AlexFlipnote/discord.http](https://github.com/AlexFlipnote/discord.http) - HTTP-interactions-first library with optional gateway and cache control. <span title="Last activity 2026-11">⚡</span>
 - [nextcord](https://github.com/nextcord/nextcord) - API wrapper forked from discord.py. <span title="Last activity 2026-11">⚡</span>
-- [interactions.py](https://github.com/interactions-py/interactions.py) - Independent bot framework, not a drop-in replacement. <span title="Last activity 2026-11">⚡</span>
-- [hata](https://github.com/HuyaneMatsu/hata) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-10">⚡</span>
 - [Novus](https://github.com/Voxel-Fox-Ltd/Novus) - Async API wrapper forked from discord.py, used by VoxelBotUtils. <span title="Last activity 2026-07">⚡</span>
 - [mccoderpy/discord.py-message-components](https://github.com/mccoderpy/discord.py-message-components) - Fork that added message components before they landed upstream. <span title="Last activity 2025-06">🕰️</span>
 
