@@ -125,8 +125,8 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 - [sonolink/sonolink](https://github.com/sonolink/sonolink) - Typed Lavalink v4 client built on msgspec; also supports Pycord and disnake. <span title="Last activity 2026-12">⚡</span>
 - [devoxin/Lavalink.py](https://github.com/devoxin/Lavalink.py) - Lavalink client with multi-node load balancing, filters, and custom sources. <span title="Last activity 2026-12">⚡</span>
 - [Cog-Creators/Red-Lavalink](https://github.com/Cog-Creators/Red-Lavalink) - Lavalink client used by Red-DiscordBot, usable in any bot. <span title="Last activity 2026-12">⚡</span>
+- [cloudwithax/pomice](https://github.com/cloudwithax/pomice) - Lavalink client with Spotify and Apple Music querying. <span title="Last activity 2026-12">⚡</span>
 - [ParrotXray/lava-lyra](https://github.com/ParrotXray/lava-lyra) - Lavalink v4 and Nodelink v3 client that also supports Pycord. <span title="Last activity 2026-11">⚡</span>
-- [cloudwithax/pomice](https://github.com/cloudwithax/pomice) - Lavalink client with Spotify and Apple Music querying. <span title="Last activity 2026-10">⚡</span>
 - [PythonistaGuild/Wavelink](https://github.com/PythonistaGuild/Wavelink) - Async Lavalink v4 client. <span title="Last activity 2026-07">⚡</span>
 - [HazemMeqdad/lavaplay.py](https://github.com/HazemMeqdad/lavaplay.py) - Lavalink v4 node manager that works with any async Discord wrapper. <span title="Last activity 2026-05">🕰️</span>
 
@@ -185,7 +185,7 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 - [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - User-installable bot for Genshin Impact, Honkai: Star Rail, and other Hoyoverse games. <span title="Last activity 2026-12">⚡</span>
 - [ChocoMeow/Vocard](https://github.com/ChocoMeow/Vocard) - Music bot for YouTube, SoundCloud, Spotify, and Twitch. <span title="Last activity 2026-12">⚡</span>
-- [Ballsdex-Team/BallsDex-DiscordBot](https://github.com/Ballsdex-Team/BallsDex-DiscordBot) - Collect and trade countryballs. <span title="Last activity 2026-11">⚡</span>
+- [Ballsdex-Team/BallsDex-DiscordBot](https://github.com/Ballsdex-Team/BallsDex-DiscordBot) - Collect and trade countryballs. <span title="Last activity 2026-12">⚡</span>
 - [poketwo/poketwo](https://github.com/poketwo/poketwo) - Pokémon catching and collecting, in the Pokécord style. <span title="Last activity 2025-02">🕰️</span>
 
 ### Specialized
@@ -305,8 +305,8 @@ disnake, nextcord, Novus, pycord, and discord.py-message-components are discord.
 - [hikari](https://github.com/hikari-py/hikari) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
 - [interactions.py](https://github.com/interactions-py/interactions.py) - Independent bot framework, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
 - [hata](https://github.com/HuyaneMatsu/hata) - Independent async wrapper, not a drop-in replacement. <span title="Last activity 2026-12">⚡</span>
-- [AlexFlipnote/discord.http](https://github.com/AlexFlipnote/discord.http) - HTTP-interactions-first library with optional gateway and cache control. <span title="Last activity 2026-11">⚡</span>
-- [nextcord](https://github.com/nextcord/nextcord) - API wrapper forked from discord.py. <span title="Last activity 2026-11">⚡</span>
+- [AlexFlipnote/discord.http](https://github.com/AlexFlipnote/discord.http) - HTTP-interactions-first library with optional gateway and cache control. <span title="Last activity 2026-12">⚡</span>
+- [nextcord](https://github.com/nextcord/nextcord) - API wrapper forked from discord.py. <span title="Last activity 2026-12">⚡</span>
 - [Novus](https://github.com/Voxel-Fox-Ltd/Novus) - Async API wrapper forked from discord.py, used by VoxelBotUtils. <span title="Last activity 2026-07">⚡</span>
 - [mccoderpy/discord.py-message-components](https://github.com/mccoderpy/discord.py-message-components) - Fork that added message components before they landed upstream. <span title="Last activity 2025-06">🕰️</span>
 
