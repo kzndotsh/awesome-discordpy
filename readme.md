@@ -63,18 +63,18 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 - [Tasks Extension](https://discordpy.readthedocs.io/en/latest/ext/tasks/index.html) - Background loops with `tasks.loop`.
 - [Interactions API Reference](https://discordpy.readthedocs.io/en/latest/interactions/api.html) - Slash commands, views, modals, and other components.
 - [Discord.py Discord Server](https://discord.gg/dpy) - Official community Discord.
-- [Official Examples](https://github.com/Rapptz/discord.py/tree/master/examples) - Example bots and snippets from the upstream repo. <span title="Last activity 2026-09">⚡</span>
-- [Discord.py GitHub](https://github.com/Rapptz/discord.py) - Upstream source repository. <span title="Last activity 2026-09">⚡</span>
+- [Official Examples](https://github.com/Rapptz/discord.py/tree/master/examples) - Example bots and snippets from the upstream repo. <span title="Last activity 2026-12">⚡</span>
+- [Discord.py GitHub](https://github.com/Rapptz/discord.py) - Upstream source repository. <span title="Last activity 2026-12">⚡</span>
 
 ## Libraries and Extensions
 
 ### Utilities
 
+- [python-discord/bot-core](https://github.com/python-discord/bot-core) - Shared utilities used by Python Discord's bots. <span title="Last activity 2026-12">⚡</span>
 - [Kyrela/discore](https://github.com/Kyrela/discore) - Bot bootstrap with log and error tracking. <span title="Last activity 2026-10">⚡</span>
 - [tibue99/ezcord](https://github.com/tibue99/ezcord) - Cogs, i18n, error webhooks, and embed helpers; also works with Pycord. <span title="Last activity 2026-10">⚡</span>
 - [InterStella0/starlight-dpy](https://github.com/InterStella0/starlight-dpy) - Paginated help commands, inline views, and converters. Pre-alpha; not for production. <span title="Last activity 2026-10">⚡</span>
 - [Soheab/discord-ext-subcommands](https://github.com/Soheab/discord-ext-subcommands) - Define prefix, slash, and hybrid subcommands across files and cogs. <span title="Last activity 2026-09">⚡</span>
-- [python-discord/bot-core](https://github.com/python-discord/bot-core) - Shared utilities used by Python Discord's bots. <span title="Last activity 2026-09">⚡</span>
 - [rnxm/discord-localization](https://github.com/rnxm/discord-localization) - JSON-file localization for command responses. <span title="Last activity 2026-09">⚡</span>
 - [clari7744/DPyUtils](https://github.com/clari7744/DPyUtils) - Duration parsing, extra converters, and a context editor that re-runs commands when the user edits their message. <span title="Last activity 2026-04">🕰️</span>
 - [beer-psi/discord-ext-track-edits](https://github.com/beer-psi/discord-ext-track-edits) - Updates or deletes the bot's reply when the user edits or deletes the command message. <span title="Last activity 2026-02">🕰️</span>
@@ -138,7 +138,7 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 ### Metrics, Monitoring, and Logging
 
-- [EthanC/Loguru-Discord](https://github.com/EthanC/Loguru-Discord) - Loguru sink that posts logs to a webhook. <span title="Last activity 2026-10">⚡</span>
+- [EthanC/Loguru-Discord](https://github.com/EthanC/Loguru-Discord) - Loguru sink that posts logs to a webhook. <span title="Last activity 2026-12">⚡</span>
 - [discord-ext-prometheus](https://github.com/ApolloRoboto/discord.py-ext-prometheus) - Prometheus metrics exporter for running bots. <span title="Last activity 2025-02">🕰️</span>
 - [python-discord/metricity](https://github.com/python-discord/metricity) - Metric collection used on the Python Discord server. <span title="Last activity 2024-09">💤</span>
 
@@ -161,7 +161,7 @@ Last Activity: ⚡ within 6 months · 🕰️ 6–24 months · 💤 over 2 years
 
 - [avizum/alpine](https://github.com/avizum/alpine) - Public source for a general-purpose bot; author recommends the hosted instance. <span title="Last activity 2026-12">⚡</span>
 - [AbstractUmbra/Mipha](https://github.com/AbstractUmbra/Mipha) - Umbra's personal bot, forked from RoboDanny and kept on latest library releases. <span title="Last activity 2026-12">⚡</span>
-- [AlexFlipnote/discord_bot.py](https://github.com/AlexFlipnote/discord_bot.py) - Minimal starter bot. <span title="Last activity 2026-10">⚡</span>
+- [AlexFlipnote/discord_bot.py](https://github.com/AlexFlipnote/discord_bot.py) - Minimal starter bot. <span title="Last activity 2026-12">⚡</span>
 - [Kile/Killua](https://github.com/Kile/Killua) - Games, moderation, and todo lists, plus extra algorithm notes in-tree. <span title="Last activity 2026-08">⚡</span>
 - [Rapptz/RoboDanny](https://github.com/Rapptz/RoboDanny) - Rapptz's production bot; commonly used as a reference implementation. <span title="Last activity 2026-06">🕰️</span>
 - [onerandomusername/monty-python](https://github.com/onerandomusername/monty-python) - Helper bot for Python project development. <span title="Last activity 2026-02">🕰️</span>
